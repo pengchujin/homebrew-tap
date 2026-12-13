@@ -1,6 +1,6 @@
 cask "tower" do
-  version "1.0.34,85"
-  sha256 "f6cba1d5bb82836fae2529a8cd96838bd0940e2c482eba4703f36d6130366e78"
+  version "1.0.34,86"
+  sha256 "a59641f0e207af4d129175bcd5b83d9a07736e9e7aa298fd4b971ba6302c2a44"
 
   url "https://github.com/pengchujin/tower/releases/download/v#{version.csv.first}-#{version.csv.second}/Tower-#{version.csv.first}-#{version.csv.second}-macOS-universal.dmg"
   name "Tower"
